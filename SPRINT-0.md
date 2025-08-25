@@ -9,5 +9,3 @@
 * **Maria Catalina Rodas** - "Developer"
 * **Veronica Elena Nievas Guardia** - "Product Owner"
 
-## 📝 SPRINT BACKLOG
-[Documentación de las Tareas asignada a cada Integrante](https://docs.google.com/document/d/1hM7yIAhnT88M0uOWvNM_u-A1xjpTycpCZVJiqKpVv4A/edit?tab=t.0)
