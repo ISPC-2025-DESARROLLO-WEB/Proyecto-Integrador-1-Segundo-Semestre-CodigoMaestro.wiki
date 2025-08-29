@@ -1,4 +1,3 @@
-**# SPRINT 0**
 ## Sprint Planning
 
 ### Inicio del Sprint Planning: 18/08/2025
