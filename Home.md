@@ -1,4 +1,4 @@
-# 🚜 AgroSilos Control - Sistema de monitoreo de humedad en silos verticales 
+# 🚜 AgroSilos Control - Monitoreo inteligente de silos y soluciones agrícolas 
 **Proyecto Integrador 1 - Segundo Semestre - 2025**  
 **Grupo: Codigo Maestro**
 
