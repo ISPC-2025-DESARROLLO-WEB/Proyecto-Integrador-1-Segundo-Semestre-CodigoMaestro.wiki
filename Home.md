@@ -1,6 +1,6 @@
 # 🚜 AgroSilos Control - Monitoreo inteligente de silos y soluciones agrícolas 
 **Proyecto Integrador 1 - Segundo Semestre - 2025**  
-**Grupo: Codigo Maestro**
+**Grupo: Código Maestro**
 
 ## 🧾 Descripción del Proyecto
 
@@ -18,7 +18,9 @@ El acceso está restringido por rol (operadores y administradores) para garantiz
 
 ## 🧠 Tecnologías Utilizadas
 
-- **Lenguaje:** Python - HTML - CSS
-- **Base de datos relacional (SQL)**
-- **Git y GitHub** 
-- **Herramientas de diagramación: Draw.io** 
+- **Lenguaje de programación:** Python - HTML - CSS
+- **Diseño de la base de datos:** PhpMyAdmin, SQL 
+- **Sistema de control de versiones:** Git y GitHub 
+- **Herramientas de diagramación:** Draw.io y LucidChart
+- **Editor de código:** Visual Studio Code
+- **Framework:** Bootstrap
