@@ -8,6 +8,7 @@ Este proyecto implementa un sistema de monitoreo de humedad en silos verticales 
 El acceso está restringido por rol (operadores y administradores) para garantizar la integridad de la configuración y los datos.
 
 ## 🧑‍💻 Funcionalidades Principales
+
 ✅ Registro e inicio de sesión de usuarios (rol Admin / Usuario Productor).
 ✅ Dashboard con gráficos en tiempo real de humedad y temperatura.
 ✅ Alertas automáticas vía correo o notificación cuando los valores superen los límites críticos.
@@ -25,7 +26,8 @@ El acceso está restringido por rol (operadores y administradores) para garantiz
 - **Editor de código:** Visual Studio Code
 - **Framework:** Bootstrap
 
-👥 Equipo de trabajo
+## 👥 Equipo de trabajo
+
 * Pablo Lihuen Romero
 * Guadalupe Magali Turri Sánchez
 * Franco Daniel Gimenez Benitez
