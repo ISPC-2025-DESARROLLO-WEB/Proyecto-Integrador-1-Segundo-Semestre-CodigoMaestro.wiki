@@ -1,5 +1,5 @@
 # 🚜 AgroSilos Control - Monitoreo inteligente de silos y soluciones agrícolas 
-**Proyecto Integrador 1 - Segundo Semestre - 2025**  
+**Proyecto Integrador 1 - Segundo Semestre - 2025  – Código Maestro**  
 **Grupo: Código Maestro**
 
 ## 🧾 Descripción del Proyecto
