@@ -24,3 +24,10 @@ El acceso está restringido por rol (operadores y administradores) para garantiz
 - **Herramientas de diagramación:** Draw.io y LucidChart
 - **Editor de código:** Visual Studio Code
 - **Framework:** Bootstrap
+
+👥 Equipo de trabajo
+Pablo Lihuen Romero
+Guadalupe Magali Turri Sánchez
+Franco Daniel Gimenez Benitez
+Maria Catalina Rodas
+Agustin Exequiel Gimenez Benitez
