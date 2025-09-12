@@ -16,7 +16,7 @@
 
 ## 📖 Documento IEEE830 
 
-**Link al archivo:**
+**Link al archivo:** https://docs.google.com/document/d/1WquJib05UMB6FdFkGbehxt7_6-0WxS0OANAO3SvzFiM/edit?usp=sharing
 
 ## 🗂️ Diagrama Entidad-Relación
 
