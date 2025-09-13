@@ -4,7 +4,7 @@
 
 ## 🔄 Daily Scrum 
 
-**Link al archivo:**
+**Link al archivo:** https://docs.google.com/document/d/1RLdJc64Db5vqv-C3ELdNS_O1hrjrwthF0qswfXBlZrg/edit?usp=sharing
 
 ## ✅ Sprint Review 
 
