@@ -24,7 +24,7 @@
 
 ## 📊 Diagrama de Clase
 
-**Link al archivo:**
+**Link al archivo:** https://docs.google.com/document/d/1Xoy0VMmiQat_Lmm62KDRJkrHEcsbe1fmbLJUPHfu8ag/edit?usp=sharing
 
 ## 🗄️ Modelo Relacional
 
