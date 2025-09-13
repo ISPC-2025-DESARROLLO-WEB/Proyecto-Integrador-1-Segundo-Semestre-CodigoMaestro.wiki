@@ -30,4 +30,4 @@
 
 ## 🗄️ Modelo Relacional
 
-**Link al archivo:** 
+**Link al archivo:** https://drive.google.com/file/d/1pm6rKG2VgL-Fy_KJ-mK_S2uGIjEf0k_G/view?usp=sharing
