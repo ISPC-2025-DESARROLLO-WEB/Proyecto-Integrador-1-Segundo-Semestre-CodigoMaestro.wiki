@@ -20,7 +20,7 @@
 
 ## 🗂️ Diagrama Entidad-Relación
 
-**Link al archivo:** https://drive.google.com/file/d/16ei_tkNMna3rF8V090rFE9VSSI4quErs/view?usp=drive_link
+**Link al archivo:** https://drive.google.com/file/d/1GD844svEUlXDKRrA5lmHTfMaiVyPFELm/view?usp=drive_link
 
 ## 📊 Diagrama de Clase
 
