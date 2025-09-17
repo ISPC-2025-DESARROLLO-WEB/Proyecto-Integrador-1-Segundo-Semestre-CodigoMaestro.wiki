@@ -24,7 +24,7 @@
 
 ## 📖 Resumen de Pagina Web (index)
 
-**link del archivo:**https://docs.google.com/document/d/1YuNnTZoopQmIawPDjNk5K88SEvDhmFjW_KkimHEMQD0/edit?usp=sharing
+**Link al archivo:** https://docs.google.com/document/d/1YuNnTZoopQmIawPDjNk5K88SEvDhmFjW_KkimHEMQD0/edit?usp=sharing
 
 ## 📊 Diagrama de Clase
 
