@@ -22,6 +22,10 @@
 
 **Link al archivo:** https://drive.google.com/file/d/1GD844svEUlXDKRrA5lmHTfMaiVyPFELm/view?usp=drive_link
 
+## 📖 Resumen de Pagina Web (index)
+
+** link del archivo:**https://docs.google.com/document/d/1YuNnTZoopQmIawPDjNk5K88SEvDhmFjW_KkimHEMQD0/edit?usp=sharing
+
 ## 📊 Diagrama de Clase
 
 **Link al archivo:** https://docs.google.com/document/d/1Xoy0VMmiQat_Lmm62KDRJkrHEcsbe1fmbLJUPHfu8ag/edit?usp=sharing
