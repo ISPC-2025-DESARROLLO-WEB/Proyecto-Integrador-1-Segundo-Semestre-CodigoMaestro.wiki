@@ -2,7 +2,7 @@
 Link al archivo: 
 
 ## 🔄 Daily Scrum
-Link al archivo: 
+Link al archivo: https://docs.google.com/document/d/1r7nVAPgTRc278iMuXyszIiQKI5xMvPwao3DDdYbyeUg/edit?usp=sharing
 
 ## ✅ Sprint Review
 Link al archivo:
