@@ -1,5 +1,5 @@
 ## 📅 Sprint Planning
-Link al archivo: 
+Link al archivo: https://docs.google.com/document/d/1e4ZqSsRXgMP2skTmBKmn2ZsCYCKAMeCpSAKujcbY2xI/edit?usp=sharing
 
 ## 🔄 Daily Scrum
 Link al archivo: https://docs.google.com/document/d/1r7nVAPgTRc278iMuXyszIiQKI5xMvPwao3DDdYbyeUg/edit?usp=sharing
