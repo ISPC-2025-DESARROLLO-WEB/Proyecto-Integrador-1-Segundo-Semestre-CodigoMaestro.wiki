@@ -19,9 +19,6 @@ Link al archivo: https://docs.google.com/document/d/1WquJib05UMB6FdFkGbehxt7_6-0
 ## 🗂️ Diagrama Entidad-Relación
 Link al archivo: 
 
-## 📖 Resumen de Pagina Web (index)
-Link al archivo: 
-
 ## 📊 Diagrama de Clase
 Link al archivo: 
 
