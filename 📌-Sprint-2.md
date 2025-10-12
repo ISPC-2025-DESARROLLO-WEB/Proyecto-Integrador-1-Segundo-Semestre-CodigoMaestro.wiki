@@ -25,4 +25,4 @@ Link al archivo: https://docs.google.com/document/d/1Xoy0VMmiQat_Lmm62KDRJkrHEcs
 Link a LucidChart: https://lucid.app/lucidchart/0e802323-2d64-4e90-aa4c-24c027da84fd/edit?viewport_loc=-341%2C-920%2C2723%2C1308%2C0_0&invitationId=inv_f69a0127-a4ee-4395-b281-91a688c0ced5
 
 ## 🗄️ Modelo Relacional
-Link al archivo: 
+Link al archivo: https://drive.google.com/file/d/1fQLcn0MNjZ2snn-eRC9gVepvGJ9Rm0Vx/view?usp=sharing
