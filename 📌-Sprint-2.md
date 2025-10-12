@@ -8,7 +8,7 @@ Link al archivo: https://docs.google.com/document/d/1r7nVAPgTRc278iMuXyszIiQKI5x
 Link al archivo: https://docs.google.com/document/d/1QciRWNuJMJ_JTrOUTFMA-GL7cDg-RjVNQ4cQrqpFpzA/edit?usp=sharing
 
 ## ♻️ Sprint Restrospective
-Link al archivo:
+Link al archivo: https://docs.google.com/document/d/19e92PZWXHXdXVcxMfvtU6XnRVGHRa6FXkkqz0qdLVN0/edit?usp=sharing
 
 ## 📝 Plantilla historias de usuarios
 Link al archivo: https://docs.google.com/spreadsheets/d/1mnxoXhoIzqnULyZfzF9xmUrEoxVgDnjq/edit?usp=sharing&ouid=103762791842985726387&rtpof=true&sd=true
