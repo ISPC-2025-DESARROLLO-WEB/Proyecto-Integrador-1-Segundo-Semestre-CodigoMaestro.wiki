@@ -17,7 +17,7 @@ Link al archivo: https://docs.google.com/spreadsheets/d/1mnxoXhoIzqnULyZfzF9xmUr
 Link al archivo: https://docs.google.com/document/d/1WquJib05UMB6FdFkGbehxt7_6-0WxS0OANAO3SvzFiM/edit?usp=sharing
 
 ## 🗂️ Diagrama Entidad-Relación
-Link al archivo: 
+Link al archivo: https://drive.google.com/file/d/1GD844svEUlXDKRrA5lmHTfMaiVyPFELm/view?usp=drive_link
 
 ## 📊 Diagrama de Clase
 Link al archivo: https://docs.google.com/document/d/1Xoy0VMmiQat_Lmm62KDRJkrHEcsbe1fmbLJUPHfu8ag/edit?usp=sharing
@@ -26,3 +26,5 @@ Link a LucidChart: https://lucid.app/lucidchart/0e802323-2d64-4e90-aa4c-24c027da
 
 ## 🗄️ Modelo Relacional
 Link al archivo: https://drive.google.com/file/d/1fQLcn0MNjZ2snn-eRC9gVepvGJ9Rm0Vx/view?usp=sharing
+## 📊 Diagrama de Clase
+Link al archivo: https://drive.google.com/file/d/1gKPUrsGKFrAIjJxE6spXIfKAs2bniKMW/view?usp=drive_link
