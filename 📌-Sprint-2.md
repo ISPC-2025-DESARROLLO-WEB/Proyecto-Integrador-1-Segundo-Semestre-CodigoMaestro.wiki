@@ -5,7 +5,7 @@ Link al archivo: https://docs.google.com/document/d/1e4ZqSsRXgMP2skTmBKmn2ZsCYCK
 Link al archivo: https://docs.google.com/document/d/1r7nVAPgTRc278iMuXyszIiQKI5xMvPwao3DDdYbyeUg/edit?usp=sharing
 
 ## ✅ Sprint Review
-Link al archivo:
+Link al archivo:https://drive.google.com/drive/folders/1puRMeKwsXclKBs4o7SSE_7_2RNG2WVC6
 
 ## ♻️ Sprint Restrospective
 Link al archivo: https://docs.google.com/document/d/19e92PZWXHXdXVcxMfvtU6XnRVGHRa6FXkkqz0qdLVN0/edit?usp=sharing
