@@ -29,4 +29,4 @@ Link a LucidChart: https://lucid.app/lucidchart/0e802323-2d64-4e90-aa4c-24c027da
 Link al archivo: https://drive.google.com/file/d/1fQLcn0MNjZ2snn-eRC9gVepvGJ9Rm0Vx/view?usp=sharing
 
 ## 📊 Diagrama de Casos de Usos
-Link al archivo: https://drive.google.com/file/d/1gKPUrsGKFrAIjJxE6spXIfKAs2bniKMW/view?usp=drive_link
+Link al archivo: https://drive.google.com/file/d/1VMLXua-xnOrjSp74NSbbF6g7i2xTymXM/view?usp=sharing
