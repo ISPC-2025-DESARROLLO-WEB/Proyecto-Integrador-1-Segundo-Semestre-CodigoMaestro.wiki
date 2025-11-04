@@ -30,3 +30,6 @@ Link al archivo: https://drive.google.com/file/d/1fQLcn0MNjZ2snn-eRC9gVepvGJ9Rm0
 
 ## 📊 Diagrama de Casos de Usos
 Link al archivo: https://drive.google.com/file/d/1VMLXua-xnOrjSp74NSbbF6g7i2xTymXM/view?usp=sharing
+
+## 📊 Poster ABP 
+Link al archivo: https://drive.google.com/file/d/1kEW5izeBOPGn1YvD0NnXV53TJXkqiWv3/view?usp=sharing 
