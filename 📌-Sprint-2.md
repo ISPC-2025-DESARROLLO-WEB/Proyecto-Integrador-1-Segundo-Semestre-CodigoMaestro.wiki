@@ -17,7 +17,7 @@ Link al archivo: https://docs.google.com/spreadsheets/d/1mnxoXhoIzqnULyZfzF9xmUr
 Link al archivo: https://docs.google.com/document/d/1WquJib05UMB6FdFkGbehxt7_6-0WxS0OANAO3SvzFiM/edit?usp=sharing
 
 ## 🗂️ Diagrama Entidad-Relación
-Link al archivo: https://drive.google.com/file/d/1GD844svEUlXDKRrA5lmHTfMaiVyPFELm/view?usp=drive_link
+Link al archivo:https://drive.google.com/drive/u/0/folders/10KXSRIQd5cdLQN1PhbH07fTxuK7J-Ln8
 link del archivo (documento):https://docs.google.com/document/d/1fSW7RE-XhIwBV8bGZYSYWpMBmNeF-sYRCfoJiicLA8o/edit?usp=drive_link
 
 ## 📊 Diagrama de Clase
